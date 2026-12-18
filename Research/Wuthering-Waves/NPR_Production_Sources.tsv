@@ -1,0 +1,66 @@
+구분	자료명	저자·기관	원문 URL	확인 범위와 조건	확인일 (KST)
+A1	전신 사선 원화	사용자 프로젝트 · 원화	https://github.com/kimjae134679/Angela-Desktop-Art/blob/main/Art/Angela.png	1024×1536. 외곽·포즈·옷 경계 측정. 하단은 잘려 있다.	2026-12-17
+A2	몸·팔·뒷머리·얼굴 분리판	사용자 프로젝트 · 분리판	https://github.com/kimjae134679/Angela-Desktop-Art/blob/main/Art/Groups.jpg	1440×1280. 독립 레이어별 투영 비례만 판독. 정면 설계도가 아니다.	2026-12-17
+A3	작화 파츠 표	사용자 프로젝트 · 파츠	https://github.com/kimjae134679/Angela-Desktop-Art/blob/main/Art/Parts.jpg	47개 2D 부품의 역할 구분. 3D 개체 수를 정하는 숫자가 아니다.	2026-12-17
+A4	표정 비교	사용자 프로젝트 · 표정	https://github.com/kimjae134679/Angela-Desktop-Art/blob/main/Art/Expressions.png	기존 작화에서 표정별로 변하는 면을 대조. 고정색 렌더의 비교용.	2026-12-17
+A5	눈 감기 비교	사용자 프로젝트 · 눈	https://github.com/kimjae134679/Angela-Desktop-Art/blob/main/Art/Blink.png	홍채·흰자·눈썹·눈꺼풀의 가림 순서를 보는 자료.	2026-12-17
+A6	자세 비교	사용자 프로젝트 · 포즈	https://github.com/kimjae134679/Angela-Desktop-Art/blob/main/Art/Poses.png	팔을 들었을 때 소매와 손의 경계. 관절 중심은 직접 보이지 않는다.	2026-12-17
+H5	Landmarks of the Human Body	Stan Prokopenko · 원 강의	https://www.proko.com/course-lesson/landmarks-of-the-human-body	흉곽을 그대로 유지해도 어깨축은 달라진다. 골반 앞점을 기준으로 기울기를 본다.	2026-12-17
+H1	쇄골과 견갑골	OpenStax · Anatomy and Physiology 2e	https://openstax.org/books/anatomy-and-physiology-2e/pages/8-1-the-pectoral-girdle	쇄골 양 끝, 어깨봉우리와 위팔뼈 관절은 같은 위치가 아니다.	2026-12-17
+H2	위팔·아래팔·손목	OpenStax · Anatomy and Physiology 2e	https://openstax.org/books/anatomy-and-physiology-2e/pages/8-2-bones-of-the-upper-limb	팔꿈치와 손목의 뼈 지표와 관절 구조를 구분하는 그림.	2026-12-17
+H3	골반과 볼기뼈	OpenStax · Anatomy and Physiology 2e	https://openstax.org/books/anatomy-and-physiology-2e/pages/8-3-the-pelvic-girdle-and-pelvis	장골능과 위앞엉덩뼈가시, 엉덩관절 소켓의 위치.	2026-12-17
+H4	무릎·정강이·발목	OpenStax · Anatomy and Physiology 2e	https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb	무릎뼈·넙다리뼈·정강뼈·종아리뼈와 복사뼈. 표면점과 회전 중심을 분리.	2026-12-17
+P1	볼 전용 에지 · 35쪽	Arc System Works · 제작자	https://www.docswell.com/s/ASW_Academy/5D2VY6-GG-Modeling#p35	정면·측면으로 지정되지 않는 사선의 볼 경계.	2026-12-17
+P2	입꼬리 깊이와 두께 · 38–39쪽	Arc System Works · 제작자	https://www.docswell.com/s/ASW_Academy/5D2VY6-GG-Modeling#p38	한 점으로 봉합하지 않고 입꼬리의 깊이와 두께를 검토.	2026-12-17
+P3	눈꼬리 깊이 · 46쪽	Arc System Works · 제작자	https://www.docswell.com/s/ASW_Academy/5D2VY6-GG-Modeling#p46	눈 전체를 돌리는 대신 눈꼬리에 깊이를 주는 대안.	2026-12-17
+P4	정면 윤곽과 하악 분리 · 54–57쪽	Arc System Works · 제작자	https://www.docswell.com/s/ASW_Academy/5D2VY6-GG-Modeling#p54	정면·측면을 유지하면서 사선 너비를 조정하는 과정.	2026-12-17
+P5	앞머리부터 UV와 스키닝까지	亥と卯 · Autodesk AREA Japan	https://area.autodesk.jp/column/tutorial/celllook-character-modeling/04-texture-rigging-skin-weight/	앞머리 뿌리 두께와 옆방향 곡률, 고정 그림자 영역의 UV.	2026-12-17
+P6	원화·러프·상세·가중치 단계 자료	亥と卯 · Autodesk AREA Japan	https://area.autodesk.jp/download/celllook-character-modeling/	03/04 ZIP 구성 확인. 개인 학습용, 재배포 제한. Max 장면은 실행하지 않음.	2026-12-17
+P7	각도별 표정 연구 인터뷰	LASENGLE 제작진 · CGWORLD	https://cgworld.jp/special-feature/202611-lasengle.html	전용 원화와 각도별 보정을 준비하는 사례. 이번 기본형의 보정 수단은 아님.	2026-12-17
+R1	Rain · v4 캐릭터 리그	Blender Studio · Demeter Dzadik	https://studio.blender.org/characters/rain/v4/	CC BY. 파일 열람, 메시 통계·변형 실험. Rain Rig (CC) Blender Foundation | studio.blender.org	2026-12-17
+R2	Rain · 얼굴 리토폴로지	Blender Studio · 강좌	https://studio.blender.org/training/stylized-character-workflow/5e5407ec8faf011a381510d7/	강좌의 제작 순서와 공개 리그의 형상키를 구분한다. 전체 강의 수강 아님.	2026-12-17
+R3	Rain · 머리 리토폴로지	Blender Studio · 강좌	https://studio.blender.org/training/stylized-character-workflow/live-hair-retopology/	머리 겉면 정리 과정의 참조 경로. 게임 헤어 단면은 아래 VRM에서 측정.	2026-12-17
+R4	DeepSeek-chan · 작업기와 .blend	ニケ · 溟月: 上善无形 / 메이드: ZipZipPipe	https://github.com/tegnike/deepseek-chan-vrm/tree/3aceb037df7a8b8126efea89d3a75664d1af868d	CC BY-NC-SA 4.0. 생성 후 보정한 삼각형 메시·모프 구조. 파일 재배포 없음.	2026-12-17
+R5	ChatVRM · AvatarSample_B.vrm	pixiv · VRoid Project	https://github.com/pixiv/ChatVRM/blob/b542aa00e19dccf9fc48ba340cf7eee011d2329a/public/AvatarSample_B.vrm	VRM 1.0 실파일 분석. 저장소 프로그램의 허용 범위와 아바타 이용 조건은 별개.	2026-12-17
+R6	VRoidPreset A–Z · 이용 조건	pixiv · 공식 FAQ	https://vroid.pixiv.help/hc/en-us/articles/4402394424089-VRoidPreset-A-Z	CC0 아님. 샘플 모델·내장 이미지의 유료 재배포 제한. 원본 재사용 권한 추정 금지.	2026-12-17
+R7	Seed-san · VRM 샘플	VirtualCast, Inc. · VRM Consortium	https://github.com/vrm-c/vrm-specification/tree/94e82dd346fa6cf0337c4421728640e5252dd38e/samples/Seed-san	VRM Public License 1.0 및 파일별 조건. 머리 단면과 재질 참조를 직접 판독.	2026-12-17
+W3	공식 캠페인 · 장리 PMX	鸣潮 / 白泽 · Bilibili	https://www.bilibili.com/blackboard/activity-4CEFBOuMiR.html	캠페인 ZIP의 파일과 사용문서 확인. 장리의 공개 MMD판만 기하 통계로 분석.	2026-12-17
+W4	공식 캠페인 · 카를로타 포함	鸣潮 / 白泽 · Bilibili	https://www.bilibili.com/blackboard/era/KqVQ6ABJ5iHyAz2W.html	파일 무결성·이름·사용 범위 확인. 용도 제한으로 메시 실측에서 제외.	2026-12-17
+W5	명조 MMD 목록	鸣潮 · 模之屋	https://www.aplaybox.com/u/811099367/model	모델별 로그인 및 별도 동의 가능. 목록 페이지가 개별 허가를 대신하지 않는다.	2026-12-17
+W6	음림 · 개별 배포 페이지	鸣潮 / 白泽 · 模之屋	https://www.aplaybox.com/details/model/C27adfI9hnjA	얼굴을 다시 만든 MMD판이라는 설명. 게임 원본과 동일하지 않다는 근거.	2026-12-17
+W1	실시간 캐릭터 밝기 인터뷰	Solon Li · KURO GAMES / Epic Games	https://www.unrealengine.com/developer-interviews/exploring-the-post-apocalyptic-charm-of-asg-open-worlds-in-wuthering-waves?lang=en	배경 환경과 시간 변화에 따라 캐릭터 밝기를 통제하는 제작 의도.	2026-12-17
+W2	Unreal Fest Tokyo · 간접광 예시	Xin Wang · KURO GAMES	https://www.docswell.com/s/EpicGamesJapan/58W89L-UE_UFT2025_KUROGAMES#p40	발표에서 공개한 장면 범위에 한함. 배포용 PMX의 재질 명세가 아니다.	2026-12-17
+W7	명조 팬 재현 코드 · HoyoToon	HoyoToon contributors · 코드	https://github.com/Hoyotoon/HoyoToon/tree/d9e5ca2f312bf16fba89dee67d32c08b482dcda4/Shaders/Wuthering%20Waves	독립 셰이더 구현. 주 보고서의 파일별 판독과 함께 사용. 원본 모델의 허가와 별개.	2026-12-17
+W8	방순이 모델링 분석	요청안받음 · 아카라이브	https://arca.live/b/wutheringwaves/100421893	한국어 비교 분석. 커뮤니티 해석은 개발사 발표나 작업 파일이 아니다.	2026-12-17
+W9	음림 MMD와 인게임 비교	미카 스튜디오 · YouTube	https://www.youtube.com/watch?v=Y8GILGpXbNk	제목·공개 설명으로 연구 범위를 확인. 프레임별 수치는 이 영상에서 가져오지 않았다.	2026-12-17
+E1	엔드필드 개발진 인터뷰	Wing / 海猫·hyf · GCORES	https://www.gcores.com/articles/192321	테스트판 발표 시점의 화풍·표현. 출시판 셰이더 내부의 증명이 아니다.	2026-12-17
+E2	실시간 렌더러 인터뷰	Will·Yayan · Apple Developer	https://developer.apple.com/news/?id=cpt08xv8	렌더러 기술의 개발사 발언. 개별 얼굴 맵 채널은 여기서 단정하지 않는다.	2026-12-17
+E3	UE와 Blender의 재현 사례	Shuyuan Ji · 제작자	https://sku11zz.github.io/AnimTA_ShuyuanJi/project-endfield-character-rendering.html	얼굴·헤어·옷·홍채를 나눠 본 사례. 게임사의 자료가 아니다.	2026-12-17
+E4	URP 재현 · 한국어 기술 정리	TechArtNomad · 如风 원문 번역	https://techartnomad.tistory.com/m/725	실험 가설의 출처. 주석·방법을 비교했으며 번역문은 2차 출처다.	2026-12-17
+E5	URP 재현 · 원문	如风 · Zhihu	https://zhuanlan.zhihu.com/p/2010357453523530486	원문 직접 접근 불가. 번역과 데모로 추적했으므로 원저자 본문 확인으로 세지 않음.	2026-12-17
+E6	URP 재현 데모	如风 · Bilibili	https://www.bilibili.com/video/BV1gpfvBhEFX/	시연 경로. 아래 Perlica 저장소와 서로 다른 제작자의 구현.	2026-12-17
+E10	캐릭터 재질 1.2.1 소개	新杨 XIYAG · Bilibili	https://www.bilibili.com/video/BV13nyyBXEUs/	이전 버전의 소개 경로. 5.3.1에서 같은 패키지를 실행한 것이 아님.	2026-12-17
+E11	노드 설명	新杨 XIYAG · Bilibili	https://www.bilibili.com/video/BV1Ra2cBVELS/	제작자 설명 경로. 파일 내 노드 구조는 공식 문서와 격리 시료로 별도 실험.	2026-12-17
+E12	재질 2.0 소개	新杨 XIYAG · Bilibili	https://www.bilibili.com/video/BV1cv6mBKEeX/	후속 자료 경로. 동영상의 2.0과 설치 도구 0.6.16은 서로 다른 버전명.	2026-12-17
+E13	관리자 캐릭터 배포 소개	茶叶味香皂 · Bilibili	https://www.bilibili.com/video/BV1fPzpBxEse/	커뮤니티 MMD 배포 경로. 실파일 취득이나 재배포 허가로 기록하지 않음.	2026-12-17
+E7	셰이더·모델 배포의 분리	新杨 XIYAG · Character Material Bridge	https://github.com/X-I-Y-A-G/character-material-bridge-blender/blob/4b9cd2a2424a896a5feffa39b6661ab28a66aa8c/README.md	0.6.16 안내. 애드온·재질팩 42종·PMX는 별개. 소스 문서만 확인.	2026-12-17
+E8	재질 브리지 사용 설명	新杨 XIYAG · 매뉴얼	https://github.com/X-I-Y-A-G/character-material-bridge-blender/blob/4b9cd2a2424a896a5feffa39b6661ab28a66aa8c/docs/USER_GUIDE.md	Blender 5.3.0 이상과 재질 슬롯 대응 요구. 설치·실행·팩 재배포 없음.	2026-12-17
+E9	배포 제작자와 모델 목록	茶叶味香皂 · 模之屋	https://www.aplaybox.com/u/760844862/model	커뮤니티 제작자. 공식 배포 아님. 개별 동의·이용권 확인 전 보류.	2026-12-17
+C1	얼굴 · 방향·반전·명암	Morgana-lgtm · Unity URP	https://github.com/Morgana-lgtm/Arknights-Endfield-Inspired-Perlica-Character-Shader/blob/40c92292eb49ecadb3a2ad4159176f0ec47e436a/Assets/Shader/FaceToonShader.shader#L156-L178	검색한 시점의 소스 직접 판독. 머리 로컬축·거울 UV·역광 보정. 사용권 미확정, 코드 미전재.	2026-12-17
+C2	얼굴 · B 채널과 림	Morgana-lgtm · Unity URP	https://github.com/Morgana-lgtm/Arknights-Endfield-Inspired-Perlica-Character-Shader/blob/40c92292eb49ecadb3a2ad4159176f0ec47e436a/Assets/Shader/FaceToonShader.shader#L235-L245	SDF의 B를 방향 계산에 재사용. 다른 제작자의 범용 규칙이 아니다. 사용권 미확정, 코드 미전재.	2026-12-17
+C3	눈 · MatCap	Morgana-lgtm · Unity URP	https://github.com/Morgana-lgtm/Arknights-Endfield-Inspired-Perlica-Character-Shader/blob/40c92292eb49ecadb3a2ad4159176f0ec47e436a/Assets/Shader/EyeToonShader.shader#L133-L146	눈의 부위색 처리와 MatCap 질감 경로를 구분했다. 사용권 미확정, 코드 미전재.	2026-12-17
+C4	앞머리 투영	Morgana-lgtm · Unity URP	https://github.com/Morgana-lgtm/Arknights-Endfield-Inspired-Perlica-Character-Shader/blob/40c92292eb49ecadb3a2ad4159176f0ec47e436a/Assets/Shader/BangsShadowSimple.shader#L42-L65	월드 공간 변위와 광색·세기에 따른 알파 조절. 사용권 미확정, 코드 미전재.	2026-12-17
+C5	헤어 하이라이트	Morgana-lgtm · Unity URP	https://github.com/Morgana-lgtm/Arknights-Endfield-Inspired-Perlica-Character-Shader/blob/40c92292eb49ecadb3a2ad4159176f0ec47e436a/Assets/Shader/HairToonShader.shader#L155-L187	방향성 하이라이트와 색상 조회표 처리. 사용권 미확정, 코드 미전재.	2026-12-17
+C6	외곽선	Morgana-lgtm · Unity URP	https://github.com/Morgana-lgtm/Arknights-Endfield-Inspired-Perlica-Character-Shader/blob/40c92292eb49ecadb3a2ad4159176f0ec47e436a/Assets/Shader/Outline%20shader.shader#L40-L79	두 번째 UV의 XY, TBN을 사용한 별도 팽창 벡터 복원. 사용권 미확정, 코드 미전재.	2026-12-17
+C7	다른 URP 외곽선 패스	TheOnlyProblem / congyuxiaoyoudao	https://github.com/congyuxiaoyoudao/Endfield_Character_Rendering/blob/2634c570011f0dd2c9199dc0e719136c69ca933e/Assets/Shaders/Library/EndfieldOutlinePass.hlsl#L7-L55	TEXCOORD7과 기하 노멀의 사용 경로 비교. 프로젝트 내 선언을 확인해야 한다.	2026-12-17
+C8	별도 Unreal 구현의 범위	blurfeng · 공개 프로젝트	https://github.com/blurfeng/arknights-endfield-npr/blob/c5be997dab13b6b404d2476fcec97ec7c7872a31/README.md	GPL-3.0 표기. README와 .uasset 명칭까지 확인했으며 엔진에서 열지 않음.	2026-12-17
+B9	형상 노멀의 수정	Junya Motomura · Arc System Works	https://www.ggxrd.com/Motomura_Junya_GuiltyGearXrd.pdf#page=21	의도적인 노멀 편집 선례. 기하 윤곽과 조명법선을 구분한다.	2026-12-17
+B10	머리 기준의 방향별 음영	Kosuke Tanaka · Tango Gameworks	https://media.gdcvault.com/gdc2024/Slides/GDC%2Bslide%2Bpresentations/Tanaka_Kosuke_3D_Toon_Rendering.pdf#page=124	각도별 얼굴 그림자 자료의 작성 사례. 명조나 엔드필드의 내부 사양이 아니다.	2026-12-17
+B1	Eevee 5.3 변경점	Blender 개발진 · 1차 문서	https://developer.blender.org/docs/release_notes/5.3/eevee/	Material Lighting 지원. 프로그램 버전과 렌더 엔진을 함께 고정한다.	2026-12-17
+B2	Light Accumulation	Blender Manual · 5.3	https://docs.blender.org/manual/id/5.3/render/shader_nodes/shader/light_accumulation.html	광원별 계산 및 누적. 모든 광원 노드를 Light 입력부 안에 둔다.	2026-12-17
+B3	Light Evaluation	Blender Manual · 5.3	https://docs.blender.org/manual/fi/5.3/render/shader_nodes/input/light_evaluation.html	방향 벡터와 마스크. 본 실험은 거리 감쇠 없는 Sun만 사용.	2026-12-17
+B4	Light Info	Blender Manual · 5.3	https://docs.blender.org/manual/en/5.3/render/shader_nodes/input/light_info.html	Power의 단위와 색을 확인. 강도를 π로 다시 나누지 않았다.	2026-12-17
+B5	Shadow Raycast	Blender Manual · 5.3	https://docs.blender.org/manual/sl/5.3/render/shader_nodes/input/shadow_raycast.html	흰색은 가리지 않음. 프로젝트 규칙에 따라 사용 강도를 따로 조절했다.	2026-12-17
+B6	Armature Modifier	Blender Manual · 5.0	https://docs.blender.org/manual/en/5.0/modeling/modifiers/deform/armature.html	Preserve Volume의 설명을 참고하고 5.3.1에서 실제 두 방식 비교.	2026-12-17
+B7	Normal Map	Blender Manual · 5.0	https://docs.blender.org/manual/ko/5.0/render/shader_nodes/displacement/normal_map.html	노멀은 Non-Color, 접선과 UV의 대응을 확인한 뒤 검수.	2026-12-17
+B8	EEVEE 재질 설정	Blender Manual · 5.0	https://docs.blender.org/manual/en/5.0/render/eevee/material_settings.html	일반 설정 개념 참고. 반투명 정렬·실시간 성능·게임 엔진은 검증 밖.	2026-12-17
