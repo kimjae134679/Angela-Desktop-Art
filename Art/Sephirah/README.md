@@ -12,5 +12,6 @@
 | [티페리트 B](06_Tiphereth_B/) | 중앙본부 | [전신](06_Tiphereth_B/01_Poses/) | [0° · 45° · 90°](06_Tiphereth_B/02_Turnaround/) | [다섯 방향](06_Tiphereth_B/03_Face/) |
 | [게부라](07_Gebura/) | 징계팀 | [전신](07_Gebura/01_Poses/) | [0° · 45° · 90°](07_Gebura/02_Turnaround/) | [다섯 방향](07_Gebura/03_Face/) |
 | [헤세드](08_Chesed/) | 복지팀 | [전신](08_Chesed/01_Poses/) | [0° · 45° · 90°](08_Chesed/02_Turnaround/) | [다섯 방향](08_Chesed/03_Face/) |
+| [비나](09_Binah/) | 추출팀 | [전신](09_Binah/01_Poses/) | [0° · 45° · 90°](09_Binah/02_Turnaround/) | [다섯 방향](09_Binah/03_Face/) |
 
 Project Moon의 《로보토미 코퍼레이션》을 참고한 비공식 팬아트입니다. 게임 원본 리소스와 아트북 내용은 포함하지 않았습니다.
