@@ -8,5 +8,6 @@
 | [예소드](02_Yesod/) | 정보팀 | [전신](02_Yesod/01_Poses/) | [0° · 45° · 90°](02_Yesod/02_Turnaround/) | [다섯 방향](02_Yesod/03_Face/) |
 | [호드](03_Hod/) | 교육팀 | [전신](03_Hod/01_Poses/) | [0° · 45° · 90°](03_Hod/02_Turnaround/) | [다섯 방향](03_Hod/03_Face/) |
 | [네짜흐](04_Netzach/) | 안전팀 | [전신](04_Netzach/01_Poses/) | [0° · 45° · 90°](04_Netzach/02_Turnaround/) | [다섯 방향](04_Netzach/03_Face/) |
+| [티페리트 A](05_Tiphereth_A/) | 중앙본부 | [전신](05_Tiphereth_A/01_Poses/) | [0° · 45° · 90°](05_Tiphereth_A/02_Turnaround/) | [다섯 방향](05_Tiphereth_A/03_Face/) |
 
 Project Moon의 《로보토미 코퍼레이션》을 참고한 비공식 팬아트입니다. 게임 원본 리소스와 아트북 내용은 포함하지 않았습니다.
