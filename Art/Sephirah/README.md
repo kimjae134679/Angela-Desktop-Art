@@ -13,5 +13,6 @@
 | [게부라](07_Gebura/) | 징계팀 | [전신](07_Gebura/01_Poses/) | [0° · 45° · 90°](07_Gebura/02_Turnaround/) | [다섯 방향](07_Gebura/03_Face/) |
 | [헤세드](08_Chesed/) | 복지팀 | [전신](08_Chesed/01_Poses/) | [0° · 45° · 90°](08_Chesed/02_Turnaround/) | [다섯 방향](08_Chesed/03_Face/) |
 | [비나](09_Binah/) | 추출팀 | [전신](09_Binah/01_Poses/) | [0° · 45° · 90°](09_Binah/02_Turnaround/) | [다섯 방향](09_Binah/03_Face/) |
+| [호크마](10_Hokma/) | 기록팀 | [전신](10_Hokma/01_Poses/) | [0° · 45° · 90°](10_Hokma/02_Turnaround/) | [다섯 방향](10_Hokma/03_Face/) |
 
 Project Moon의 《로보토미 코퍼레이션》을 참고한 비공식 팬아트입니다. 게임 원본 리소스와 아트북 내용은 포함하지 않았습니다.
