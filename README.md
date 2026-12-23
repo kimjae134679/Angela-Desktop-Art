@@ -1,33 +1,40 @@
-# 안젤라 · 원화와 모션 자료
+# 로보토미 코퍼레이션 · 세피라 원화
 
-![안젤라 데스크톱 무음 데모](Art/Preview.webp)
+말쿠트부터 호크마까지 열 명의 원화 121장입니다. 이름이나 얼굴을 누르면 그 인물의 원화를 한눈에 볼 수 있습니다.
 
-[동영상으로 보기](Art/Preview.mp4)　·　[원화 크게 보기](Art/Angela.png)　·　[자료 한 번에 받기](https://github.com/kimjae134679/Angela-Desktop-Art/archive/refs/heads/main.zip)
+[전신 비율 비교](Height.png)　·　[호드의 추가 표정](03_Hod/#추가-표정)
 
-## 원화
+[![열 명의 전신 비율 비교](Height.png)](Height.png)
 
-| 작업 원화 | 파츠 합성 | 데스크톱 적용 |
-| :---: | :---: | :---: |
-| ![작업 원화](Art/Angela.png) | ![파츠 합성](Art/Composite.png) | ![적용 모습](Art/Current.jpg) |
+《라이브러리 오브 루이나》 인물 프로필의 키를 참고해 신발 밑창부터 정수리까지 맞췄습니다. 티페리트 B의 신장은 확인하지 못해 비교표에서만 A와 같은 높이로 배치했습니다.
 
-## 표정과 시선
+## 인물별 원화
 
-![여섯 가지 표정](Art/Expressions.png)
+각 폴더에는 원작 자세, 기본 자세, 전신 T자와 A자, 전신 0°·45°·90°, 얼굴 0°·30°·45°·60°·90°가 있습니다. 소품을 쓰는 인물은 소품을 사용한 모습과 옆에 따로 둔 모습을 모두 담았습니다.
 
-![눈을 뜨고 감는 과정](Art/Eyes.png)
+| [말쿠트](01_Malkuth/) · 지휘팀 | [예소드](02_Yesod/) · 정보팀 |
+|:---:|:---:|
+| [![말쿠트 정면](01_Malkuth/03_Face/Face_000.png)](01_Malkuth/) | [![예소드 정면](02_Yesod/03_Face/Face_000.png)](02_Yesod/) |
+| [자세](01_Malkuth/01_Poses/) · [삼면도](01_Malkuth/02_Turnaround/) · [얼굴](01_Malkuth/03_Face/) | [자세](02_Yesod/01_Poses/) · [삼면도](02_Yesod/02_Turnaround/) · [얼굴](02_Yesod/03_Face/) |
 
-![눈꺼풀 동작 참고](Art/Blink.png)
+| [호드](03_Hod/) · 교육팀 | [네짜흐](04_Netzach/) · 안전팀 |
+|:---:|:---:|
+| [![호드 정면](03_Hod/03_Face/Face_000.png)](03_Hod/) | [![네짜흐 정면](04_Netzach/03_Face/Face_000.png)](04_Netzach/) |
+| [자세](03_Hod/01_Poses/) · [삼면도](03_Hod/02_Turnaround/) · [얼굴](03_Hod/03_Face/) | [자세](04_Netzach/01_Poses/) · [삼면도](04_Netzach/02_Turnaround/) · [얼굴](04_Netzach/03_Face/) |
 
-## 자세와 파츠
+| [티페리트 A](05_Tiphereth_A/) · 중앙본부 | [티페리트 B](06_Tiphereth_B/) · 중앙본부 |
+|:---:|:---:|
+| [![티페리트 A 정면](05_Tiphereth_A/03_Face/Face_000.png)](05_Tiphereth_A/) | [![티페리트 B 정면](06_Tiphereth_B/03_Face/Face_000.png)](06_Tiphereth_B/) |
+| [자세](05_Tiphereth_A/01_Poses/) · [삼면도](05_Tiphereth_A/02_Turnaround/) · [얼굴](05_Tiphereth_A/03_Face/) | [자세](06_Tiphereth_B/01_Poses/) · [삼면도](06_Tiphereth_B/02_Turnaround/) · [얼굴](06_Tiphereth_B/03_Face/) |
 
-![포즈 시안](Art/Poses.png)
+| [게부라](07_Gebura/) · 징계팀 | [헤세드](08_Chesed/) · 복지팀 |
+|:---:|:---:|
+| [![게부라 정면](07_Gebura/03_Face/Face_000.png)](07_Gebura/) | [![헤세드 정면](08_Chesed/03_Face/Face_000.png)](08_Chesed/) |
+| [자세](07_Gebura/01_Poses/) · [삼면도](07_Gebura/02_Turnaround/) · [얼굴](07_Gebura/03_Face/) | [자세](08_Chesed/01_Poses/) · [삼면도](08_Chesed/02_Turnaround/) · [얼굴](08_Chesed/03_Face/) |
 
-![머리카락, 몸, 팔과 얼굴 조합](Art/Groups.jpg)
+| [비나](09_Binah/) · 추출팀 | [호크마](10_Hokma/) · 기록팀 |
+|:---:|:---:|
+| [![비나 정면](09_Binah/03_Face/Face_000.png)](09_Binah/) | [![호크마 정면](10_Hokma/03_Face/Face_000.png)](10_Hokma/) |
+| [자세](09_Binah/01_Poses/) · [삼면도](09_Binah/02_Turnaround/) · [얼굴](09_Binah/03_Face/) | [자세](10_Hokma/01_Poses/) · [삼면도](10_Hokma/02_Turnaround/) · [얼굴](10_Hokma/03_Face/) |
 
-![파츠 분리 자료](Art/Parts.jpg)
-
-## 초기 시안
-
-![초기 원화](Art/Initial.png)
-
-비공식 팬 작업 · 이미지와 무음 영상만 담은 자료 모음입니다.
+Project Moon의 《로보토미 코퍼레이션》을 참고한 비공식 팬아트입니다. 게임 원본 리소스와 아트북 이미지는 포함하지 않았습니다.
